@@ -81,7 +81,19 @@ xxx -->
 The source code of DeltaCata is licensed under the Attribution-NonCommercial-NoDerivatives 4.0 International license given in the `LICENSE` file.
 
 ## 🗞️ Citation and Contact <a name="citation"></a>
-Citation: Coming soon.
+Citation: 
+```bibtex
+@article{10.1038/s41467-026-79287-x,
+    author = {Yuan, Qianmu and Zhu, Mingming and Xu, Pei and Rao, Jiahua and Cao, Lichuang and Liu, Jianzhong and Lu, Yutong and Yang, Yuedong},
+    title = {Effective enzyme engineering through modeling kinetic parameter changes upon mutations with geometric deep learning},
+    journal = {Nature Communications},
+    year = {2026},
+    month = {11},
+    issn = {2041-1723},
+    doi = {10.1038/s41467-026-79287-x},
+    url = {https://doi.org/10.1038/s41467-026-79287-x}
+}
+```
 
 
 Contact:  
